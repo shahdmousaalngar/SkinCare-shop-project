@@ -1,0 +1,28 @@
+<div class="product-detail-container" *ngIf="product"> 
+    <div class="image-section">
+        <img [src]="product.image" [alt]="product.name">
+    </div>
+    <div class="info-section">
+        <h2>{{ product.name }}</h2>
+        <p class="price-display">{{ formatPrice(product.price)}}</p>
+        
+        <div class="description">
+            <h3>Description</h3>
+            <p>{{ product.description }}</p>
+        </div>
+
+        <button (click)="addToCart()" class="add-to-cart-btn large">
+            Add to Cart
+        </button>
+    </div>
+</div>
+<!-- @if (product) {
+  <div class="details">
+    <h2>{{ product.name }}</h2>
+    <img [src]="product.image" alt="{{ product.name }}">
+    <p>{{ product.description }}</p>
+    <p><strong>السعر:</strong> {{ product.price }} ج.م</p>
+  </div>
+} @else {
+  <p>المنتج غير موجود</p>
+} -->

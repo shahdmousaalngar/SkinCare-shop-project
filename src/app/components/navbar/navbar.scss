@@ -1,0 +1,55 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-bottom: 2px solid #250125; 
+}
+
+.logo a {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none; 
+    
+    span {
+        margin-left: 5px;
+    }
+}
+
+.nav-links {
+    list-style: none; 
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 5px 10px;
+    transition: color 0.3s;
+    
+    &:hover {
+        color: #250125;
+        border-bottom: 2px solid #250125;
+    }
+}
+.nav-links .cart {
+  margin-left: 30px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  user-select: none;
+
+  span {
+    color: #000;
+  }
+}

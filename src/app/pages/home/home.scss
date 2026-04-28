@@ -1,0 +1,36 @@
+:host {
+    display: block; 
+    background-color:  #f7f7f7;
+    padding: 20px 0;
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: #250125;
+    text-align: center;
+    margin: 20px 0 40px 0;
+    padding: 0 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+@media (max-width: 1024px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: 1fr; 
+        padding: 0 15px;
+    }
+}
